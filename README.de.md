@@ -7,7 +7,7 @@ Registrierung, ohne fremde Server, mit Ende-zu-Ende-Verschlüsselung.**
 
 Einen Link auf dem Handy kopieren — ein paar Sekunden später ist er auf dem
 Computer. Ein Dokument im Büro ins Fenster ziehen — es wartet schon auf dem
-Handy. Alles liegt in **deiner eigenen Cloud** (Dropbox, Google Drive oder MEGA) und
+Handy. Alles liegt in **deiner eigenen Cloud** (Dropbox, Google Drive, MEGA, WebDAV oder S3) und
 wird direkt auf dem Gerät verschlüsselt: Die Cloud sieht nur bedeutungslose
 Bytes.
 
@@ -18,7 +18,7 @@ Bytes.
 | 🐧 **Linux** | Flatpak mit automatischen Updates oder AppImage — eine einzige Datei ohne Installation; getestet auf dem Steam Deck |
 | 🌐 **Browser** | https://kernien.github.io/transmitter-web/ — keine Installation nötig |
 
-Version **1.7.2**.
+Version **1.8.0**.
 
 > **Sprache der Oberfläche.** Die App gibt es auf Englisch und Russisch; auf
 > einem deutschen System ist sie auf Englisch (umschalten unter ⚙ „Settings“).
@@ -78,7 +78,7 @@ Computer und Browser.
   schwarze Hintergrund schont den Akku bei OLED-Bildschirmen. Dazu beliebte
   dunkle Editor-Designs: Dracula, Nord, One Dark, Solarized Dark, Gruvbox,
   Catppuccin Mocha, Tokyo Night, Monokai, GitHub Dark, Rosé Pine,
-  Ayu Mirage, Everforest, Vice City.
+  Ayu Mirage, Everforest, Vice City sowie Themen-Presets zu Dawn of War IV (Dawn of War IV, Space Marines, Orks, Necrons, Adeptus Mechanicus).
 - **Fotos direkt im Verlauf.** Vorschauen bei Einträgen mit Bildern und eine
   Vollbildansicht mit Zoom. Große Fotos (über 10 MB) werden auf Knopfdruck
   geladen.
@@ -202,7 +202,7 @@ Cloud-Anmeldung werden in diesem Browser gespeichert.
 
 1. Tippe auf **Neuer Schlüssel** („New key“), gib einen Namen ein (z. B.
    „Privat ↔ Arbeit“) und wähle die Cloud (**Dropbox**, **Google
-   Drive** oder **MEGA**) und die **maximale Dateigröße** („Maximum file size“; später
+   Drive**, **MEGA**, **WebDAV** oder **S3**) und die **maximale Dateigröße** („Maximum file size“; später
    änderbar: ⋮ beim Tresor → „File size…“) → **Erstellen** („Create“).
 2. Der QR-Code des Schlüssels erscheint — du kannst ihn schließen, er ist
    jederzeit über das ⋮-Menü erreichbar.
@@ -211,7 +211,7 @@ Cloud-Anmeldung werden in diesem Browser gespeichert.
    Verlauf öffnet sich. Bei MEGA meldest du dich mit E-Mail und Passwort
    direkt in der App an (und mit einem Code, falls die
    Zwei-Faktor-Authentifizierung aktiv ist); das Passwort wird nicht
-   gespeichert.
+   gespeichert. Für **WebDAV** (Nextcloud, ownCloud, NAS) gibst du Serveradresse, Benutzername und Passwort ein; für **S3** (MinIO, Cloudflare R2, AWS S3 usw.) die Adresse inklusive Bucket-Name, Access Key, Secret Key und Region.
 
 ### 2. Weitere Geräte: denselben Tresor verbinden
 

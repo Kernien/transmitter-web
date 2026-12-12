@@ -4,7 +4,7 @@
 
 **在自己的设备之间传递链接和文件——无需注册，不经第三方服务器，端到端加密。**
 
-在手机上复制一个链接，几秒钟后它就出现在电脑上。在办公室把文档拖进窗口，它已经在手机上等着你。所有内容都保存在**你自己的云盘**（Dropbox、Google Drive 或 MEGA）中，并在设备上直接加密：云盘只能看到毫无意义的字节。
+在手机上复制一个链接，几秒钟后它就出现在电脑上。在办公室把文档拖进窗口，它已经在手机上等着你。所有内容都保存在**你自己的云盘**（Dropbox、Google Drive、MEGA、WebDAV 或 S3）中，并在设备上直接加密：云盘只能看到毫无意义的字节。
 
 | | |
 |---|---|
@@ -13,7 +13,7 @@
 | 🐧 **Linux** | 可自动更新的 Flatpak，或 AppImage——单个文件，无需安装；已在 Steam Deck 上测试 |
 | 🌐 **浏览器** | https://kernien.github.io/transmitter-web/ ——无需安装 |
 
-版本 **1.7.2**。
+版本 **1.8.0**。
 
 > **界面语言。** 应用界面有英语和俄语；在中文系统上显示为英语（可在 ⚙ 设置“Settings”中切换）。本指南中的按钮名称先给出中文，括号内是应用中实际显示的英文，例如 **新建密钥**（“New key”）。
 
@@ -47,7 +47,7 @@
 - **在所有设备上删除。** 删除的条目会从所有设备上消失，云盘中的文件也一并删除。
 - **设备名称。** 每个条目都显示来源设备：“Redmi 10”、“Redmi 10 · work”、“笔记本”。
 - **英语和俄语界面。** 语言跟随系统，或在应用中选择。
-- **自选外观。** 浅色或深色主题、跟随系统，或选择配色预设：海洋（Ocean）、森林（Forest）、日落（Sunset）、夜晚（Night，纯黑背景，在 OLED 屏幕上更省电）。还有流行的深色编辑器主题：Dracula、Nord、One Dark、Solarized Dark、Gruvbox、Catppuccin Mocha、Tokyo Night、Monokai、GitHub Dark、Rosé Pine、Ayu Mirage、Everforest、Vice City。
+- **自选外观。** 浅色或深色主题、跟随系统，或选择配色预设：海洋（Ocean）、森林（Forest）、日落（Sunset）、夜晚（Night，纯黑背景，在 OLED 屏幕上更省电）。还有流行的深色编辑器主题：Dracula、Nord、One Dark、Solarized Dark、Gruvbox、Catppuccin Mocha、Tokyo Night、Monokai、GitHub Dark、Rosé Pine、Ayu Mirage、Everforest、Vice City，以及 Dawn of War IV 主题预设（Dawn of War IV、Space Marines、Orks、Necrons、Adeptus Mechanicus）。
 - **在列表中直接看照片。** 带图片的条目显示预览，可全屏查看并缩放。较大的照片（超过 10 MB）点击按钮后才加载。
 - **在应用内直接阅读文档。** 文本文件（`.txt`、`.csv`、`.json`、`.log`、源代码）、带格式的 Markdown 和 Word `.docx` 文档点击即可打开：可选择、复制，可切换等宽字体。
 - **在应用内直接播放视频和音乐**（Android、Windows、浏览器）：支持拖动进度和全屏，几乎支持所有格式（`.mp4`、`.mkv`、`.avi`、`.mp3`、`.flac`…）。播放视频时屏幕不会熄灭；关闭屏幕后音乐仍会继续播放。
@@ -113,9 +113,9 @@ Linux 版没有二维码扫描器——请以字符串形式粘贴密钥。密�
 
 ### 1. 第一台设备：创建库
 
-1. 点击 **新建密钥**（“New key”），输入名称（例如“个人 ↔ 工作”），选择云盘（**Dropbox**、**Google Drive** 或 **MEGA**）和 **最大文件大小**（“Maximum file size”，之后可在库的 ⋮ → “File size…” 中更改）→ **创建**（“Create”）。
+1. 点击 **新建密钥**（“New key”），输入名称（例如“个人 ↔ 工作”），选择云盘（**Dropbox**、**Google Drive**、**MEGA**、**WebDAV** 或 **S3**）和 **最大文件大小**（“Maximum file size”，之后可在库的 ⋮ → “File size…” 中更改）→ **创建**（“Create”）。
 2. 屏幕上会显示密钥的二维码——可以关闭，之后随时可在 ⋮ 菜单中找到。
-3. 点击新建的库 → **登录 Dropbox**（“Sign in to Dropbox”，或 Google Drive）。登录并允许访问，条目列表随即打开。MEGA 直接在应用中用邮箱和密码登录（如果开启了两步验证，还需输入验证码）；密码不会被保存。
+3. 点击新建的库 → **登录 Dropbox**（“Sign in to Dropbox”，或 Google Drive）。登录并允许访问，条目列表随即打开。MEGA 直接在应用中用邮箱和密码登录（如果开启了两步验证，还需输入验证码）；密码不会被保存。对于 **WebDAV**（Nextcloud、ownCloud、NAS），请输入服务器地址、用户名和密码；对于 **S3**（MinIO、Cloudflare R2、AWS S3 等），请输入包含存储桶名称的地址、访问密钥（Access key）、私密密钥（Secret key）和区域。
 
 ### 2. 其他设备：连接同一个库
 

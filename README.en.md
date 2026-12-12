@@ -7,7 +7,7 @@ servers, end-to-end encrypted.**
 
 Copy a link on your phone — a couple of seconds later it's on your computer.
 Drop a document into the window at work — it's waiting for you on your phone.
-Everything is stored in **your own cloud** (Dropbox, Google Drive or MEGA) and encrypted
+Everything is stored in **your own cloud** (Dropbox, Google Drive, MEGA, WebDAV or S3) and encrypted
 right on the device: the cloud only ever sees meaningless bytes.
 
 | | |
@@ -17,7 +17,7 @@ right on the device: the cloud only ever sees meaningless bytes.
 | 🐧 **Linux** | Flatpak with automatic updates, or AppImage — a single file, no installation; tested on Steam Deck |
 | 🌐 **Browser** | https://kernien.github.io/transmitter-web/ — nothing to install |
 
-Version **1.7.2**. The interface is in **English and Russian** — it follows the
+Version **1.8.0**. The interface is in **English and Russian** — it follows the
 system language, or pick one in ⚙ *Settings*.
 
 ## Why
@@ -72,7 +72,7 @@ On any board, open **⋮ → Sub-boards** to create a separate feed inside it. A
   preset: *Ocean*, *Forest*, *Sunset*, *Night (black)* — the black background
   saves battery on OLED screens. Popular dark code-editor themes too: Dracula,
   Nord, One Dark, Solarized Dark, Gruvbox, Catppuccin Mocha, Tokyo Night,
-  Monokai, GitHub Dark, Rosé Pine, Ayu Mirage, Everforest, Vice City.
+  Monokai, GitHub Dark, Rosé Pine, Ayu Mirage, Everforest, Vice City, plus Dawn of War IV themed presets (Dawn of War IV, Space Marines, Orks, Necrons, Adeptus Mechanicus).
 - **Photos right in the feed.** Previews for items with pictures and a
   full-screen viewer with zoom. Large photos (over 10 MB) load on request.
 - **Documents right in the app.** Text files (`.txt`, `.csv`, `.json`, `.log`,
@@ -184,14 +184,14 @@ are remembered in that browser.
 ### 1. First device: create a vault
 
 1. Tap **New key**, give it a name (e.g. “Personal ↔ Work”) and choose the
-   cloud (**Dropbox**, **Google Drive** or **MEGA**) and the **maximum file size** (you
+   cloud (**Dropbox**, **Google Drive**, **MEGA**, **WebDAV** or **S3**) and the **maximum file size** (you
    can change it later: ⋮ next to the vault → “File size…”) → **Create**.
 2. The key's QR code appears — you can close it; it's always available from
    the ⋮ menu.
 3. Tap the new vault → **Sign in to Dropbox** (or Google Drive). Sign in and
    allow access — the feed opens. For MEGA you sign in with your email and
    password right in the app (plus a code if two-factor authentication is
-   on); the password isn't stored.
+   on); the password isn't stored. For **WebDAV** (Nextcloud, ownCloud, NAS), enter your server address, username and password; for **S3** (MinIO, Cloudflare R2, AWS S3, etc.), enter the address including the bucket name, access key, secret key and region.
 
 ### 2. Other devices: connect the same vault
 
